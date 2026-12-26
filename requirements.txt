@@ -1,0 +1,7 @@
+numpy
+opencv-python
+joblib
+tensorflow
+scikit-learn
+xgboost
+ipyfilechooser
